@@ -1,4 +1,4 @@
-# Projet-ML1---ISE2-ENEAM
+# Projet ML1 ISE2-ENEAM
 # Classification Softmax sur la base Iris, from scratch
 
 Classification des fleurs de la base **Iris** avec la **régression Softmax** codée de zéro, uniquement avec `numpy`.
@@ -44,16 +44,14 @@ Prérequis : Python 3.9 ou plus récent.
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/<votre-utilisateur>/<nom-du-depot>.git
-cd <nom-du-depot>
+git clone https://github.com/fulgence03/Projet-ML1---ISE2-ENEAM.git
+cd Projet-ML1---ISE2-ENEAM
 
 # 2. Créer et activer un environnement virtuel
 python -m venv venv
 source venv/bin/activate        # Mac / Linux
 venv\Scripts\activate           # Windows (cmd)
 
-# 3. Installer les dépendances
-pip install -r requirements.txt
 ```
 
 ## Utilisation
@@ -67,8 +65,4 @@ Ouvrir `softmax_classification_iris.ipynb` puis exécuter les cellules dans l'or
 
 ## Membres du groupe
 
-ARILESSOU Irmine
-ASSAH Ralph
-ATAKOUN Fulgence
-NABALOUM Jean Noël
-TCHABOZIRE Emmanuel
+ARILESSOU Irmine - ASSAH Ralph - ATAKOUN Fulgence - NABALOUM Jean Noël - TCHABOZIRE Emmanuel
