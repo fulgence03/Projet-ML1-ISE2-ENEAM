@@ -44,8 +44,8 @@ Prérequis : Python 3.9 ou plus récent.
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/fulgence03/Projet-ML1---ISE2-ENEAM.git
-cd Projet-ML1---ISE2-ENEAM
+git clone https://github.com/fulgence03/Projet-ML1-ISE2-ENEAM.git
+cd Projet-ML1-ISE2-ENEAM
 
 # 2. Créer et activer un environnement virtuel
 python -m venv venv
